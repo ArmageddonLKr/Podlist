@@ -1,4 +1,4 @@
-const CACHE = 'podlist-v6';
+const CACHE = 'podlist-v7';
 
 const PRECACHE = [
   './',
