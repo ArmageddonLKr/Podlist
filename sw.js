@@ -1,9 +1,9 @@
-const CACHE = 'podlist-v8';
+const CACHE = 'podlist-v9';
 
 const PRECACHE = [
   './',
   './index.html',
-  './style.css',
+  './style.css?v=8',
   './script.js',
   './manifest.json',
   './assets/icon-192.png',
